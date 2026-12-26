@@ -147,3 +147,9 @@ If you find this project helpful, please consider:
 
 </div>
 
+## Construcción del esqueleto para la rama project/serach-agent
+Usar los comandos:
+```bash
+uv init --no-package
+uv add langchain langchain-openai langchain-tavily tavily-python python-dotenv black isort
+```
